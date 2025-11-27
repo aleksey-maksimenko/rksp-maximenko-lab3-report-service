@@ -1,0 +1,6 @@
+ru\maximenko\data_service\DataServiceApplication.class
+ru\maximenko\data\model\UserEvent.class
+ru\maximenko\data\api\DefaultApi.class
+ru\maximenko\data_service\UserEventController.class
+ru\maximenko\data\api\ApiUtil.class
+ru\maximenko\data_service\UserEventEntity.class
